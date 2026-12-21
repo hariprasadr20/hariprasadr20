@@ -4,10 +4,6 @@
     pip install fonttools
     python3 scripts/render.py
 
-The look is adapted from Aahil Khan’s original profile: warm paper with a grid, Space Grotesk, a yellow
-accent used sparingly, and neobrutalist cards (hard border, hard offset shadow).
-Dark mode is the site's Tokyo Night theme.
-
 An SVG shown through <img> cannot fetch anything, so fonts are subset to the
 characters each file uses and embedded as data URIs. Embedding Space Mono also
 means the ASCII art lines up the same in every browser.
