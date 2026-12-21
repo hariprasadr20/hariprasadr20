@@ -487,14 +487,14 @@ def project(theme, item, num):
 # ------------------------------------------------------------------ stack
 
 STACK = [
-    ("Languages", [("Python", "python-original"), ("SQL", None), ("TypeScript", "Typescript"), ("JavaScript", "javascript-original")]),
-    ("Data Analytics", [("Excel", None), ("Power BI", None), ("Tableau", None), ("Pandas", None), ("NumPy", None)]),
-    ("Visualization", [("Matplotlib", None), ("Seaborn", None), ("Data cleaning", None), ("EDA", None)]),
-    ("AI / ML", [("Scikit-learn", None), ("OpenCV", None), ("MediaPipe", None), ("LlamaIndex", None), ("LLM APIs", None)]),
-    ("AI / Retrieval", [("RAG", None), ("Embeddings", None), ("Semantic search", None)]),
-    ("Web Development", [("React", "react-original"), ("Next.js", "nextjs-original"), ("Node.js", "nodejs-original"), ("FastAPI", "FastAPI"), ("Streamlit", None)]),
-    ("Databases", [("MySQL", "mysql-original"), ("MongoDB", None), ("Redis", "redis-original")]),
-    ("Developer Tools", [("Git", "git-original"), ("GitHub", None), ("Jupyter", None)]),
+    ("Languages", [("Python", "python-original"), ("SQL", "sql"), ("TypeScript", "Typescript"), ("JavaScript", "javascript-original")]),
+    ("Data Analytics", [("Excel", "excel"), ("Power BI", "powerbi"), ("Tableau", "tableau"), ("Pandas", "pandas"), ("NumPy", "numpy")]),
+    ("Visualization", [("Matplotlib", "matplotlib"), ("Seaborn", "seaborn"), ("Data cleaning", "data-cleaning"), ("EDA", "eda")]),
+    ("AI / ML", [("Scikit-learn", "scikitlearn"), ("OpenCV", "opencv"), ("MediaPipe", "mediapipe"), ("LlamaIndex", "llamaindex"), ("LLM APIs", "llm-apis")]),
+    ("AI / Retrieval", [("RAG", "rag"), ("Embeddings", "embeddings"), ("Semantic search", "semantic-search")]),
+    ("Web Development", [("React", "react-original"), ("Next.js", "nextjs-original"), ("Node.js", "nodejs-original"), ("FastAPI", "FastAPI"), ("Streamlit", "streamlit")]),
+    ("Databases", [("MySQL", "mysql-original"), ("MongoDB", "mongodb"), ("Redis", "redis-original")]),
+    ("Developer Tools", [("Git", "git-original"), ("GitHub", "github"), ("Jupyter", "jupyter")]),
 ]
 # Marks too dark to read on the dark theme; there they are drawn in the ink colour.
 DARK_MARKS = {"express-original", "amazonwebservices-original-wordmark", "prisma-original",
