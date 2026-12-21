@@ -268,8 +268,6 @@ NOW = [
     ("", "at SIES Nerul"),
     ("exploring", "Data & AI"),
     ("building", "AI applications"),
-    ("research", "Intrusion detection"),
-    ("interned", "V&V Comptech"),
     ("", "open to work"),
 ]
 
